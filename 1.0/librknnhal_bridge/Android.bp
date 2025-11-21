@@ -21,11 +21,15 @@ cc_library_shared {
     ],
 }
 
-ndk_library {
-    name: "librknnhal_bridge.rockchip",
-    symbol_file: "librknnhal_bridge.map.txt",
-    first_version: "27",
-}
+/* The ndk_library entry below has been removed. Having this here causes Android to believe
+ * that the NDK stubs need to be regenerated. I'm not totally sure I understand the reason to
+ * have this library appear as a system NDK.
+ */
+//ndk_library {
+//    name: "librknnhal_bridge.rockchip",
+//    symbol_file: "librknnhal_bridge.map.txt",
+//    first_version: "27",
+//}
 
 prebuilt_etc {
     name: "public.libraries-rockchip",
