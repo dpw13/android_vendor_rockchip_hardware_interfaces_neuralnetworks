@@ -21,7 +21,6 @@
 #include <hidlmemory/mapping.h>
 #include <sys/cdefs.h>
 __BEGIN_DECLS
-#define LOG_TAG "neuralnetworks@ndk_bridge"
 
 namespace rockchip::nn::hal {
     using android::sp;

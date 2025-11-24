@@ -16,9 +16,6 @@ cc_library_shared {
     include_dirs: [
         "hardware/rockchip/rknpu2/runtime/RK3588/Android/librknn_api/include/",
     ],
-    cppflags: [
-        "-Wno-error",
-    ],
 }
 
 /* The ndk_library entry below has been removed. Having this here causes Android to believe

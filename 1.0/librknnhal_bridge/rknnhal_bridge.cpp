@@ -12,6 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+#define LOG_TAG "neuralnetworks@ndk_bridge"
+
 #include <rockchip/hardware/neuralnetworks/1.0/IRKNeuralnetworks.h>
 #include <log/log.h>
 #include <iostream>

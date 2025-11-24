@@ -12,6 +12,8 @@
 // See the License for the specific language governing permissions and
 // limitations under the License.
 
+#define LOG_TAG "neuralnetworks@ndk_bridge"
+
 #include <cutils/properties.h>
 #include <sys/mman.h>
 #include "RockchipNeuralnetworksBuilder.h"
@@ -496,7 +498,7 @@ int RockchipNeuralnetworksBuilder::rknn_set_io_mem(rknn_context context, rknn_te
     android::hardware::hidl_handle handle;
 
     if (sizeof(rknn_tensor_attr) != sizeof(RKNNTensorAttr)) {
-        ALOGE("sizeof(rknn_tensor_attr) != sizeof(::rockchip::hardware::neuralnetworks::V1_0::RKNNTensorAttr): %ld vs %ld\n",
+        ALOGE("sizeof(rknn_tensor_attr) != sizeof(::rockchip::hardware::neuralnetworks::V1_0::RKNNTensorAttr): %zd vs %zd\n",
                 sizeof(rknn_tensor_attr), sizeof(::rockchip::hardware::neuralnetworks::V1_0::RKNNTensorAttr));
         return -1;
     }
